@@ -1,0 +1,16 @@
+SFML 2.6.2
+
+linux64/
+  Headers and shared libraries from this machine's WSL install (/usr/local).
+  Modules: audio, graphics, system, window.
+
+win64/
+  Official package: SFML-2.6.2-windows-gcc-13.1.0-mingw-64-bit
+  Requires MinGW-w64 GCC 13.1.0 (WinLibs SEH) for linking.
+  Runtime DLLs are in win64/bin/.
+
+To refresh Windows bundle (if missing):
+  wsl bash scripts/fetch-sfml-windows.sh
+
+To refresh Linux bundle from WSL /usr/local:
+  wsl bash scripts/copy-sfml-linux.sh

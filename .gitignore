@@ -1,0 +1,9 @@
+notarcaea
+notarcaea.exe
+userdata.txt
+*.o
+*.dll
+x64/
+.vscode/
+Thumbs.db
+.DS_Store
